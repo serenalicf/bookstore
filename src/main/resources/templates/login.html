@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns: th="http://www.thymeleaf.org">
+<!-- xmlns:sec="http://www.thymeleaf.org/thymeleaff-extras- springsecurity5">-->
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+</head>
+<body>
+<div class="login">
+
+    <div class="error" th:if="${param.error}">Invalid username/password</div>
+    <form th:action="@{/login}" method="post">
+        <div>
+            <input name="username" Placeholder="Enter username" type="text"/>
+            <input name="password" placeholder="Enter password" type=" password"/>
+        </div>
+        <div class="submit">
+            <input type="submit" value=" Login"/>
+        </div>
+    </form>
+</div>
+</body>
+</html>

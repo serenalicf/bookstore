@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns: th="http://www.thymeleaf.org"
+ xmlns:sec="http://www.thymeleaf.org/thymeleaff-extras- springsecurity5">
+<head>
+    <meta charset="UTF-8">
+    <title>Resource Page</title>
+</head>
+<body>
+<h2>Welcome User <span sec:authentication="name"></span></h2>
+<form th:action="@{/logout}" method="post">
+  <input type="submit" value="Logout"/>
+</form>
+</body>
+</html>
